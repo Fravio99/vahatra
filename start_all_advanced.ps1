@@ -5,7 +5,7 @@ $BaseDir = Split-Path -Parent $MyInvocation.MyCommand.Definition
 # Configuration chemins
 # ------------------------
 $BackendDir   = Join-Path $BaseDir "Vahatra"
-$EnvDir       = Join-Path $BaseDir "env\Scripts"
+$EnvDir       = Join-Path $BaseDir "venv\Scripts"
 $FrontendDir  = Join-Path $BaseDir "vahatra-frontend"
 
 $BackendLog   = Join-Path $BaseDir "backend_log.txt"
